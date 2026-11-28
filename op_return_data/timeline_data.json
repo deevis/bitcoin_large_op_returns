@@ -247017,5 +247017,43 @@
     "hasDecoded": true,
     "preview": "0x0678e4dc98a5a0f327c30918140666a051856e5161bd3c9f30ba799f1dab925b|depositor=bc1q6d2hsdyd4g34uxjp3wm6cuxhhu2g3hwesturqk|",
     "blockDir": "block_977972"
+  },
+  {
+    "id": "block_977992_e8c6b18474952a451ce4a87072f61722e578a6217a2ea4a661e0edc5fa9d6673_1",
+    "block": 977992,
+    "timestamp": 1795904901,
+    "date": "2026-11-28T22:28:21",
+    "txid": "e8c6b18474952a451ce4a87072f61722e578a6217a2ea4a661e0edc5fa9d6673",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Unknown",
+    "fee": 1270,
+    "feeRate": 5.25,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0xd902472da42da2dc60549e1bfe0df20ea32db4fcf34ce4ee06ef8e6d9859ea6d|depositor=bc1q6d2hsdyd4g34uxjp3wm6cuxhhu2g3hwesturqk|",
+    "blockDir": "block_977992"
+  },
+  {
+    "id": "block_977992_d55df39ac995205f8462ce08a92ab786364484d48695c00229c80edd2285aaa9_7",
+    "block": 977992,
+    "timestamp": 1795904901,
+    "date": "2026-11-28T22:28:21",
+    "txid": "d55df39ac995205f8462ce08a92ab786364484d48695c00229c80edd2285aaa9",
+    "vout": 7,
+    "size": 559,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Unknown",
+    "fee": 1159,
+    "feeRate": 1.25,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "Koinvote event\nTitle: Who do you prefer as Spain\u2019s next prime minister?\nDescription:\nSpain holds a general election on November 29, 2026. The new Congress then votes on the next prime minister. Who do...",
+    "blockDir": "block_977992"
   }
 ]
