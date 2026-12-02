@@ -249582,5 +249582,24 @@
     "hasDecoded": true,
     "preview": "The Refund Procedure Has Been Completed; Transfer Of Funds To Blockchain\u2019s Correspondent Wallet Due To a Mismatch Between The Sender\u2019s And Recipient\u2019s Wallet Types. The Combined Balances Of Wallet 1 A...",
     "blockDir": "block_978473"
+  },
+  {
+    "id": "block_978474_f1fbba6aab2a74675f30b29c42b7eb001f682cd078b0a57d20e28ef0e0e2e587_1",
+    "block": 978474,
+    "timestamp": 1796217560,
+    "date": "2026-12-02T13:19:20",
+    "txid": "f1fbba6aab2a74675f30b29c42b7eb001f682cd078b0a57d20e28ef0e0e2e587",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 1276,
+    "feeRate": 4.12,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x8fabfb6a42146ec7b86ce1a47af813161aa3205db5211139b27efc7f7b208262|depositor=bc1qamtwdm6t2lhnwf9k0xtcny7rlmzmwkgwylz0x8|",
+    "blockDir": "block_978474"
   }
 ]
