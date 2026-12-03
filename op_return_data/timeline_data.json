@@ -250646,5 +250646,24 @@
     "hasDecoded": true,
     "preview": "0x195df0593a284895e220652c7e86aa726aec35af2896dff6671db04fa843d327|depositor=bc1qgfrk3kgd0klxkh6xfrhuvuqj5za2z0gwjxxlae|",
     "blockDir": "block_978629"
+  },
+  {
+    "id": "block_978630_9c2cc51f653eae99a604c68b975c8da1185095dd9a6efa42bf568bcf67c20608_1",
+    "block": 978630,
+    "timestamp": 1796309331,
+    "date": "2026-12-03T14:48:51",
+    "txid": "9c2cc51f653eae99a604c68b975c8da1185095dd9a6efa42bf568bcf67c20608",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Marathon Digital",
+    "fee": 2631,
+    "feeRate": 8.51,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x9d1d4cc990b99ac88574842356545cb43421c95b17d5e8e99592885cf999525b|depositor=bc1qrvqpmcpug26llsqkpuzafdcv8s98zmswmautl8|",
+    "blockDir": "block_978630"
   }
 ]
