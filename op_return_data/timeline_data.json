@@ -251900,5 +251900,24 @@
     "hasDecoded": true,
     "preview": "0x8e44c10897c037183284c5037944d86c6e66a6fee82a17a82cbb736b37309fcf|depositor=bc1q7h0zmpq565ppkfq5dzuqzug7lk0xwzyuwlh7dv|",
     "blockDir": "block_978772"
+  },
+  {
+    "id": "block_978773_d723bac706b2dc1793630cee6c69dc405e3bfaa2a6eb740f2a5f5a7d8e37641e_0",
+    "block": 978773,
+    "timestamp": 1796405116,
+    "date": "2026-12-04T17:25:16",
+    "txid": "d723bac706b2dc1793630cee6c69dc405e3bfaa2a6eb740f2a5f5a7d8e37641e",
+    "vout": 0,
+    "size": 337,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 500,
+    "feeRate": 1.01,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "The Refund Procedure Has Been Completed; Recipient Wallet Correction - Status: PRW. Outstanding Amount: 0.02500000 BTC; Refund Initiator: Sayeed Khan; https://www.blockchain.com/explorer/transactions/...",
+    "blockDir": "block_978773"
   }
 ]
