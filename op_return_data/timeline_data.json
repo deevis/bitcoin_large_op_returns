@@ -251919,5 +251919,43 @@
     "hasDecoded": true,
     "preview": "The Refund Procedure Has Been Completed; Recipient Wallet Correction - Status: PRW. Outstanding Amount: 0.02500000 BTC; Refund Initiator: Sayeed Khan; https://www.blockchain.com/explorer/transactions/...",
     "blockDir": "block_978773"
+  },
+  {
+    "id": "block_978775_aed6d1a55eef8c7a0f584efb18225473a39e451ca58bb742b928517d98b39aa1_1",
+    "block": 978775,
+    "timestamp": 1796407677,
+    "date": "2026-12-04T18:07:57",
+    "txid": "aed6d1a55eef8c7a0f584efb18225473a39e451ca58bb742b928517d98b39aa1",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 3196,
+    "feeRate": 10.31,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0xf4a44f366d8bbcf025116bd35d3f34fccbf5d161d73c05f9b8f10e5b3930a8e4|depositor=bc1qqzjwq3ywedsx3uqvcurewqv600wlhjmfl5ys67|",
+    "blockDir": "block_978775"
+  },
+  {
+    "id": "block_978775_acb0107526fd33f01d8c516998006265ec45c6623bb58fea477cee7137edbb6b_1",
+    "block": 978775,
+    "timestamp": 1796407677,
+    "date": "2026-12-04T18:07:57",
+    "txid": "acb0107526fd33f01d8c516998006265ec45c6623bb58fea477cee7137edbb6b",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 3302,
+    "feeRate": 13.64,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0xc3f72c06472e46f52012ceb72292e3c493ddb817ff73ddd1184dba265aa69777|depositor=bc1q6d2hsdyd4g34uxjp3wm6cuxhhu2g3hwesturqk|",
+    "blockDir": "block_978775"
   }
 ]
