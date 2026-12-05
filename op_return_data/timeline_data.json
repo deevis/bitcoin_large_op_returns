@@ -253211,5 +253211,24 @@
     "hasDecoded": true,
     "preview": "Replace-By-Fee - The Procedure Has Been Initiated; Refund Procedure Initiator: Dhalita Rendhawa; Executor: DApps Platform, Inc. Trust Wallet; Recipient: Dhalita Rendhawa; Main Trust Wallet: bc1qsvealm...",
     "blockDir": "block_978869"
+  },
+  {
+    "id": "block_978871_ccb6ad9fe317816b55faf65b3213ba9d38d6cc91fd061f9a36f700c41a51ebc2_1",
+    "block": 978871,
+    "timestamp": 1796468031,
+    "date": "2026-12-05T10:53:51",
+    "txid": "ccb6ad9fe317816b55faf65b3213ba9d38d6cc91fd061f9a36f700c41a51ebc2",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 4230,
+    "feeRate": 13.69,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0xe1a866ab786bf92cac793ae95a95f3d520b6533f62ea38bb612524bfdbac1d5e|depositor=bc1q5j0vzch7gt28nnjm8dkqhmgnaqvmh0km7qfd2w|",
+    "blockDir": "block_978871"
   }
 ]
