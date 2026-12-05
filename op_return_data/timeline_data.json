@@ -253097,5 +253097,24 @@
     "hasDecoded": true,
     "preview": "0x70fef9d7f3a489236cb22b0ad8437363244adf8283dfbc88c3a66e6850f1d4d2|depositor=bc1qasdvmgltxpxm8kkh2k2qp28gupgznq0kqh2cnw|",
     "blockDir": "block_978853"
+  },
+  {
+    "id": "block_978854_7437212cec947b0fc8d611f4ac79cb95be65179a6463c73ad15c9c6686daa47b_1",
+    "block": 978854,
+    "timestamp": 1796458555,
+    "date": "2026-12-05T08:15:55",
+    "txid": "7437212cec947b0fc8d611f4ac79cb95be65179a6463c73ad15c9c6686daa47b",
+    "vout": 1,
+    "size": 1408,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "F2Pool",
+    "fee": 333,
+    "feeRate": 0.2,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwm1:m:ProofOfWork.Me WORK AMO Expanded Liquidity Declaration\nmodel=work-amo-expanded-liquidity-v1\nnetwork=livenet\ntokenId=d4e5ebf11d104d6a63fb74e42094364b25a5f7199a09e5c0e71408972466a8b8\nextends=pwt-...",
+    "blockDir": "block_978854"
   }
 ]
