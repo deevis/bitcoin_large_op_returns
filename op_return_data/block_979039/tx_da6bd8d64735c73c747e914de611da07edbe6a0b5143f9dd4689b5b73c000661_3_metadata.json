@@ -1,0 +1,18 @@
+{
+  "block_number": 979039,
+  "block_time": "2026-12-06T17:56:55",
+  "mined_by": "Foundry USA",
+  "transaction_id": "da6bd8d64735c73c747e914de611da07edbe6a0b5143f9dd4689b5b73c000661",
+  "vout_index": 3,
+  "data_size": 173,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f52440102bf173d9c20d11b6d8d010000000013883da692e7e754722cbd35d50af778d707e33dee218b620517be2f84e05c608f5830039b330a029e3b8a70c7cc6366603b386152eeef90c1335a2fde8a5060d807255ee2225966d2fc1da552c0b65dd1b180075e1ca59e7281d33cd4b9735fa6b78b21cbd265423536ac61fef575368149ef49c66d74fd52d6314e78f3d147a403c7c64b767d66b1888d0273256d32bc253449f93f7f16",
+  "transaction_fee_sats": 725,
+  "transaction_size_vbytes": 483,
+  "fee_rate_sats_per_vbyte": 1.5,
+  "cost_per_byte_of_data": 4.19,
+  "tx_inputs": 2,
+  "tx_outputs": 5
+}
