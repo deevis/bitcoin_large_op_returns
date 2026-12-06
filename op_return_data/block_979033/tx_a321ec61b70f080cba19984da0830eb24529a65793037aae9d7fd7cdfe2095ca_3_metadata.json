@@ -1,0 +1,18 @@
+{
+  "block_number": 979033,
+  "block_time": "2026-12-06T16:43:41",
+  "mined_by": "F2Pool",
+  "transaction_id": "a321ec61b70f080cba19984da0830eb24529a65793037aae9d7fd7cdfe2095ca",
+  "vout_index": 3,
+  "data_size": 332,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f52440106bf173d9c20d11b6d0226010000000025d711fb2095e18a7932eb5b25062d50f7b9b1f24d8c94fae519d5bebbfc228536d9fe267a27a13e4f988bb80b2bb451399386fa28590baee51621f335f624479fe4d6ea7295e6a7320899a3bffc25d9906f88af065249e0022fa1d4db0842e2f1fb61903b97eae9dac6451bad21be0ede704ea302dfc70736be26dba02d89364d265a9e5d0d1e7179405067b897cfa7e22bb31325a2f53c270100000000237c34ff4e7fc9a0ae4b39744b5d78ca6073ea0583a7687cd7f54ca4ece4915b8e07e56f14e643dcc7ffb99e7ffcd3e49af021ddd2c4ac67326b15f8786fcf249a770e293bcd4ec7b374ec85087863be48509b6993c9b8175e3429b2e238be17ed6a57a4a5245dd3a58d5ccca8326635ec71254a3942ccf3b5dfba154a7fadbda6fe90de4aef46a637db2a245fffeb0ff2e76ed078e845db",
+  "transaction_fee_sats": 1670,
+  "transaction_size_vbytes": 667,
+  "fee_rate_sats_per_vbyte": 2.5,
+  "cost_per_byte_of_data": 5.03,
+  "tx_inputs": 2,
+  "tx_outputs": 5
+}
