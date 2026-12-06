@@ -1,0 +1,18 @@
+{
+  "block_number": 979043,
+  "block_time": "2026-12-06T18:21:26",
+  "mined_by": "Marathon Digital",
+  "transaction_id": "848ba66a8b10af865609c914d04744d359cba289faeb4df727dfcf34964dc131",
+  "vout_index": 3,
+  "data_size": 332,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f52440106bf173d9c20d11b6d0263030000000006f2a3708c961c898c814d45cb7abcf7c40914d273239884228434bd0079da3b46a9b62eb960b4823fcd0a3be6d518d7b9d1d6ed8a8f7f9b537c5bbe2b6d5565d6bc85e3366c04f0feb7fdc6bfcf1ce60af9885298ad14ceca015b25e665ebdc8368458f385f923f4d324bdc2963235e708a1c464e7ee253c935d78b83556dac1a1b530cbd80ce88b08a5c0caffc28fb8aeb2783cc35c3e76403000000001c90d62a5febdb1c0e58eb83ddd1798bef396d9bd840f1f015c3b05b9abfde1f0aa9e636572799f17b6c0f8f6a3576800da83d6a77d548210dc46848ec80a67e35ef578e94c412171ffc8f5a79cfec37bd1f47f825274ee53ab49afece4b36b23b8d9161197bf1c15bf96bf6e908a9084494eb6349bd80f011fa8099cbd97339b5b0e0ef7d4f3b3c68169ffb74ede0b22a1f7d2de2e63d7d",
+  "transaction_fee_sats": 1613,
+  "transaction_size_vbytes": 645,
+  "fee_rate_sats_per_vbyte": 2.5,
+  "cost_per_byte_of_data": 4.86,
+  "tx_inputs": 2,
+  "tx_outputs": 5
+}
