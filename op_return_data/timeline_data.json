@@ -255700,5 +255700,43 @@
     "hasDecoded": true,
     "preview": "0x3d116e7fceed12ed2a60c608a9b24fcbfe0f357ea25ccabed90ff8d1affe7452|depositor=bc1qxp3lhgm2d2zw9yhaujsyt8lkv4sfl2l0ncp65z|",
     "blockDir": "block_979009"
+  },
+  {
+    "id": "block_979011_7063e8a4ba98537c26a9ba0c715d9ebf01f3ae01f740e2e022003edf0f9f8722_1",
+    "block": 979011,
+    "timestamp": 1796560982,
+    "date": "2026-12-06T12:43:02",
+    "txid": "7063e8a4ba98537c26a9ba0c715d9ebf01f3ae01f740e2e022003edf0f9f8722",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 3194,
+    "feeRate": 10.3,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x2a7c81ff2aa96dbbdef712035ef5965683f05f55d8c48c84f9aefa95fdb1c43b|depositor=bc1qslsa6tptx6rupcru4sz6j2yndt6apuxtdjwdev|",
+    "blockDir": "block_979011"
+  },
+  {
+    "id": "block_979011_cd87421472f8b945fc107faeac87349888198f068eabdda6e2c2e178702ba226_1",
+    "block": 979011,
+    "timestamp": 1796560982,
+    "date": "2026-12-06T12:43:02",
+    "txid": "cd87421472f8b945fc107faeac87349888198f068eabdda6e2c2e178702ba226",
+    "vout": 1,
+    "size": 1642,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 285,
+    "feeRate": 0.15,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwt1:seal5:b1dbd2dd86166a27b56803c7e071ec4cfc06e5e273a6860e71548eff786828ea:eyJhbW91bnRNb2RlbCI6ImNhbm9uaWNhbC13b3JrLWFtby1wcm9vZi11bml0LWFtb3VudC12MyIsImFuY2hvclNjcmlwdFB1YktleSI6Ijc2YTkxNDU0N2UxYjhl...",
+    "blockDir": "block_979011"
   }
 ]
