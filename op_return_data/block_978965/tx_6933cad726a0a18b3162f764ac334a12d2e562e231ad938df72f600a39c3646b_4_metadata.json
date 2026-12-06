@@ -1,0 +1,18 @@
+{
+  "block_number": 978965,
+  "block_time": "2026-12-06T03:50:32",
+  "mined_by": "Unknown",
+  "transaction_id": "6933cad726a0a18b3162f764ac334a12d2e562e231ad938df72f600a39c3646b",
+  "vout_index": 4,
+  "data_size": 431,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f5244010b04f5dfe426e27ac6c5ef0e0023ff61af34520c4f443b9e967accc012c4c7bffeff4aa9e5828be493faadf98a0702000000000000d025000000000000225120a9bad165cd7d539cf2ceb68df99214e5e5a4c2ab2a8366ad6cc4fda294b169ac7220cf7bf8aff863521534ddf501110caa63ef3b7c1c8b0090a9ba7ca30f81c4dcedb2b7cedc8416894d9c9423b5e8f6042982d92f8d09697046577781f19e89000000000085ff0e000c48cc774c2d597d5393910deda4546756b615ea31560ca011a83adde3fdecdd28aba4fa82f1705565d39cb78b5e91b3cb6e8781fb11cff7a73f25ce106b2e3120c342baf5a913fd3e4e6cac4e6096c8312fe45e978fe2c89bca578c7f4903d219a79a849bf07176328e88ea0a9eead5d13ae091fa6181545873a946d3e863cb140d8eb6fa8b3e75621ff204e403118719b887b432454a30bca190824abcdb2812884fba2ccd5add44d006f7f034fd8973e9464341ad2a65280bd8fc7a5c42dc16c8f966631847bfb854ff5ab14f1999e8c17d3a45cf798d6c399fb5b50b20f90b11ae70dd6d2697ee4aaf6369d60cce082bb912ff369ab858dce934c76c12ca",
+  "transaction_fee_sats": 2470,
+  "transaction_size_vbytes": 988,
+  "fee_rate_sats_per_vbyte": 2.5,
+  "cost_per_byte_of_data": 5.73,
+  "tx_inputs": 2,
+  "tx_outputs": 7
+}
