@@ -1,0 +1,18 @@
+{
+  "block_number": 979030,
+  "block_time": "2026-12-06T16:23:55",
+  "mined_by": "SpiderPool",
+  "transaction_id": "63eeee36bf3beb11b24b5fa40ac0db4be3845ece7bdf3b95e5f8c03d62b2f28f",
+  "vout_index": 3,
+  "data_size": 173,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f52440102bf173d9c20d11b6dfa00000000002da1b078a8e9706199800779714ff5fddf1930c29d01cd1194b7078c6da84bb932c59633dda3c7c6288fe0a2b743862cd01577965de398afadd4b72b1fd9537c2f35f39faa8f0b4bb1bd13326270e0a8822e272bd8a4e9390a919d245aa9025d5a800b4e5253715a717dfd554dbb94f4a682d1e1c0db8cdf1c727bcdcea5f71fd8d203163ed5e43d894a4c59db3348c8cbc82fc8a56cc6df",
+  "transaction_fee_sats": 2174,
+  "transaction_size_vbytes": 483,
+  "fee_rate_sats_per_vbyte": 4.5,
+  "cost_per_byte_of_data": 12.57,
+  "tx_inputs": 2,
+  "tx_outputs": 5
+}
