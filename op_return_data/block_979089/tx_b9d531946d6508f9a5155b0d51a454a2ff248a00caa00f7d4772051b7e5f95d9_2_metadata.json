@@ -1,0 +1,18 @@
+{
+  "block_number": 979089,
+  "block_time": "2026-12-07T00:39:01",
+  "mined_by": "Foundry USA",
+  "transaction_id": "b9d531946d6508f9a5155b0d51a454a2ff248a00caa00f7d4772051b7e5f95d9",
+  "vout_index": 2,
+  "data_size": 263,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "424c4b31495001093132372e302e302e313025022010571cb9d204124592bff680153be4789edd873a998f242eed84900b927df3250201010302839d9fa4d44e00069e15bc575d8196a102b98a486920bb9829d9a28eb6485ef70831302e30302e30313026022100f9942927663f703002e73081cd45cf9f038a2374955fe787e378a0acd2d48c7b02010103029b1db139014546fa854df237f181044cf52bfdb2ef86a4d458ea1d721656f74a0f3135392e3230332e3134382e3137303026022100b585e9c415ff574d5cbdc97aed9e9062283a34bb5ea250f9e9f7e36944175cfe02010103026b9307c3648a5cd8a803e76d44e79485d751b94cd499f839bf8a68c302dc884b",
+  "transaction_fee_sats": 14999,
+  "transaction_size_vbytes": 572,
+  "fee_rate_sats_per_vbyte": 26.22,
+  "cost_per_byte_of_data": 57.03,
+  "tx_inputs": 1,
+  "tx_outputs": 4
+}
