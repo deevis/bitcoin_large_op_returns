@@ -1,0 +1,18 @@
+{
+  "block_number": 979174,
+  "block_time": "2026-12-07T17:21:53",
+  "mined_by": "Foundry USA",
+  "transaction_id": "070f05ff8251162113f66afddb3e1de9522656a7faa3c544a2c30e265048974a",
+  "vout_index": 4,
+  "data_size": 431,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f5244010bbf173d9c20d11b6de0f00e002207e0992d2c1a4f3b64bd3eb8dcefb07e0a364fa95eabc26d7288be2fb896d7c903000000000000a8610000000000002251204b2d3d01615f7d755e2d0b660267703cacd06440f9dc8048cbba89024ce3b7a2cf3e37e11f44cffd8b960dc51850f4f0a262fdbcae65a035fe1c20cc00925f3b2b52230962be76ddbe4003ff387e5e8754ee1fda368783135a87eeb898f4215b0000000000a0000f00149a92851a913d565dec20c6b08a01c806be85efcac94f6eea66e8fa0cb887081a8a0e45ab3f22e6ee312efaca0cbbc0afd8015e826dadfc6fe547ef8d9eb16d12bcbce45afe3d06c66b9f4f16bb611c0de6bd429faed243915e0f33e3c9d3da2446acb76e10b73f7a9e16c170f74c707bf37744172c24cae2b979716caad2c32655a5adeb4971d8b889b119ac35ffbfaad5b4f22caa0f536afe8369719800492d666c934f8dfcf35d3ed85ddca32f495e6688fa7aac1f9d21fc7c1191fe10772665243d59db0b898f54333ea8d41a75b3daea239797a1ffd734c6ce3d167c702d0de672fd8f909e9f3325a6d5cb38ff8a10b942192a2e72770cda3a83eee8c2",
+  "transaction_fee_sats": 5819,
+  "transaction_size_vbytes": 1058,
+  "fee_rate_sats_per_vbyte": 5.5,
+  "cost_per_byte_of_data": 13.5,
+  "tx_inputs": 3,
+  "tx_outputs": 7
+}
