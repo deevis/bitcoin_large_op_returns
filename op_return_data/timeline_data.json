@@ -261457,5 +261457,43 @@
     "hasDecoded": true,
     "preview": "0x6813face899715fe3710935490d7ddafedaa3c0081b89e43dddcaca779426ddf|depositor=bc1qypw92zv5nltf6sxus8vgradqz9aw3dtnn3zlru|",
     "blockDir": "block_979452"
+  },
+  {
+    "id": "block_979453_1f15b896f8b20d8c7cfc4ec38d72ff11635a4fc91c55811328af6546a6ae9348_1",
+    "block": 979453,
+    "timestamp": 1796838399,
+    "date": "2026-12-09T17:46:39",
+    "txid": "1f15b896f8b20d8c7cfc4ec38d72ff11635a4fc91c55811328af6546a6ae9348",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "F2Pool",
+    "fee": 1861,
+    "feeRate": 6.0,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0xe64999efe242c8caa040679f7446b3829c3d686ce943da2ac4f20d6a26a0a35f|depositor=bc1ql2dadyrv05qz46qdyprnxlstm9zxx9uhp6kk84|",
+    "blockDir": "block_979453"
+  },
+  {
+    "id": "block_979453_50ab585aa0dc04cbd63f5d7e4533f6fb0916f021394ced8892cb9369b7c808ea_0",
+    "block": 979453,
+    "timestamp": 1796838399,
+    "date": "2026-12-09T17:46:39",
+    "txid": "50ab585aa0dc04cbd63f5d7e4533f6fb0916f021394ced8892cb9369b7c808ea",
+    "vout": 0,
+    "size": 88,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "F2Pool",
+    "fee": 250,
+    "feeRate": 1.04,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "I need 100 BTC to retire and stop being a slave, thanks!\n#GoBigOrGoHome\n\nPS: Merry Xmas!",
+    "blockDir": "block_979453"
   }
 ]
