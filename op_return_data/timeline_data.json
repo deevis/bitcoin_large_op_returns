@@ -265371,5 +265371,24 @@
     "hasDecoded": true,
     "preview": "0x20f32420ddab78867416b621cab3acc937bd53aafea739d70180238dc30dcc7f|depositor=bc1q6d2hsdyd4g34uxjp3wm6cuxhhu2g3hwesturqk|",
     "blockDir": "block_979735"
+  },
+  {
+    "id": "block_979739_bac386ffc2fbb960d030c0ae69efbc8c94a4f840fb66517f064ccb808507977d_1",
+    "block": 979739,
+    "timestamp": 1797040029,
+    "date": "2026-12-12T01:47:09",
+    "txid": "bac386ffc2fbb960d030c0ae69efbc8c94a4f840fb66517f064ccb808507977d",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "F2Pool",
+    "fee": 2271,
+    "feeRate": 7.33,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x332acdc12492d211099adf06e75f41529d0a03f594a8d1ccb069e11782e31c50|depositor=bc1qz4ka9ncaxfjnecl8zvpuh3yl2rkrswwx3qq4ms|",
+    "blockDir": "block_979739"
   }
 ]
