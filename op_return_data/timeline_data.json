@@ -265447,5 +265447,43 @@
     "hasDecoded": true,
     "preview": "0xad9ddedf61b7fb4e13aa21f1c0389d5e2f77f8c1ef5880438a12fded62db4a42|depositor=bc1q6kqlz3a0agq3xggy0xnlkz6jvpleqyzmh5uqqg|",
     "blockDir": "block_979750"
+  },
+  {
+    "id": "block_979753_9f8c592447e8c07083a295f078878b05d300be258693b86165971ccc35fa2355_2",
+    "block": 979753,
+    "timestamp": 1797050289,
+    "date": "2026-12-12T04:38:09",
+    "txid": "9f8c592447e8c07083a295f078878b05d300be258693b86165971ccc35fa2355",
+    "vout": 2,
+    "size": 87,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 263,
+    "feeRate": 0.51,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwm1:m:ELON MUSK IS COOKED\n\nMIGHT BE HISTORIES BIGGEST FRAUD\n\nDON'T TRUST VERIFY\n\n$WORK",
+    "blockDir": "block_979753"
+  },
+  {
+    "id": "block_979753_9f8c592447e8c07083a295f078878b05d300be258693b86165971ccc35fa2355_1",
+    "block": 979753,
+    "timestamp": 1797050289,
+    "date": "2026-12-12T04:38:09",
+    "txid": "9f8c592447e8c07083a295f078878b05d300be258693b86165971ccc35fa2355",
+    "vout": 1,
+    "size": 177,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 263,
+    "feeRate": 0.51,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwb1:post:eyJ2IjoxLCJ0ZXh0IjoiRUxPTiBNVVNLIElTIENPT0tFRFxuXG5NSUdIVCBCRSBISVNUT1JJRVMgQklHR0VTVCBGUkFVRFxuXG5ET04nVCBUUlVTVCBWRVJJRllcblxuJFdPUksiLCJwcm9vZlNpZ25hbFNhdHMiOjU0Nn0",
+    "blockDir": "block_979753"
   }
 ]
