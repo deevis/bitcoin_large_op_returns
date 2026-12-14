@@ -271679,5 +271679,24 @@
     "hasDecoded": true,
     "preview": "0xcafa4555abccf272aa6e891aaaf47691b0f4155593dd821e461ef8296a07b21d|depositor=bc1qey8g7zylqj2m4kqldweaumt56nj6nx5l2zptnr|",
     "blockDir": "block_980089"
+  },
+  {
+    "id": "block_980092_6d1d99cee51b54f74391c7db7a03194b0e2cb7d9c605fe812df47e8db282cc76_1",
+    "block": 980092,
+    "timestamp": 1797227518,
+    "date": "2026-12-14T05:51:58",
+    "txid": "6d1d99cee51b54f74391c7db7a03194b0e2cb7d9c605fe812df47e8db282cc76",
+    "vout": 1,
+    "size": 1642,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "ViaBTC",
+    "fee": 285,
+    "feeRate": 0.15,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwt1:seal5:ce33e4cf8eca3bf80e5506b36638bfdc55949b1c20ff774af07bbb0dfbc73845:eyJhbW91bnRNb2RlbCI6ImNhbm9uaWNhbC13b3JrLWFtby1wcm9vZi11bml0LWFtb3VudC12MyIsImFuY2hvclNjcmlwdFB1YktleSI6Ijc2YTkxNDU0N2UxYjhl...",
+    "blockDir": "block_980092"
   }
 ]
