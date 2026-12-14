@@ -273883,5 +273883,43 @@
     "hasDecoded": true,
     "preview": "0xe347eb9a4119dc0e065d7a2793044916073a60ee72728dc57eefb0f18636edad|depositor=bc1qdh4gugk98n7m6xzz0wel08nnpwxuzm5m6vuham|",
     "blockDir": "block_980182"
+  },
+  {
+    "id": "block_980184_45cf861155fb404a4dccfa8c7bc8aa4f7da0e186c1ef046f862395db1fec6699_0",
+    "block": 980184,
+    "timestamp": 1797280077,
+    "date": "2026-12-14T20:27:57",
+    "txid": "45cf861155fb404a4dccfa8c7bc8aa4f7da0e186c1ef046f862395db1fec6699",
+    "vout": 0,
+    "size": 309,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 868,
+    "feeRate": 2.0,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "Q512 // 2026-12-14 // A post-quantum proof-of-work chain, anchored to Bitcoin. Its code lives on its own chain so it can always rebuild itself. Checkpoint h=7065 hash=11ccd7e56fcdb681a5c8db83b45aa9c54...",
+    "blockDir": "block_980184"
+  },
+  {
+    "id": "block_980184_71f93c41486f1af3f6cbe284fd70e550b2e65480138e18bcc1bda56620acc08d_1",
+    "block": 980184,
+    "timestamp": 1797280077,
+    "date": "2026-12-14T20:27:57",
+    "txid": "71f93c41486f1af3f6cbe284fd70e550b2e65480138e18bcc1bda56620acc08d",
+    "vout": 1,
+    "size": 1642,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 323,
+    "feeRate": 0.17,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwt1:seal5:f675b96a7a8bbd5cf5c4a9cf90a4068224a9c608586c1e9da5823e77c4221ce0:eyJhbW91bnRNb2RlbCI6ImNhbm9uaWNhbC13b3JrLWFtby1wcm9vZi11bml0LWFtb3VudC12MyIsImFuY2hvclNjcmlwdFB1YktleSI6Ijc2YTkxNGIwM2RlZmNi...",
+    "blockDir": "block_980184"
   }
 ]
