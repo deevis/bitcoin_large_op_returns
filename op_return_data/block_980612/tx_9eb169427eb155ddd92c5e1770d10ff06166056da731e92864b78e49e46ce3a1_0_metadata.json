@@ -1,0 +1,18 @@
+{
+  "block_number": 980612,
+  "block_time": "2026-12-18T01:55:35",
+  "mined_by": "Unknown",
+  "transaction_id": "9eb169427eb155ddd92c5e1770d10ff06166056da731e92864b78e49e46ce3a1",
+  "vout_index": 0,
+  "data_size": 102,
+  "file_type": "json",
+  "mime_type": "application/json",
+  "storage_format": "text",
+  "raw_data_hex": "7b2270223a226372632d3230222c226f70223a2273776170222c22657865223a226c6561662c61786274222c22616d74223a22363335353737333636353935333739222c22736c6970223a2233362e3639222c2261736b223a22332e3333303332303337227d",
+  "transaction_fee_sats": 1340,
+  "transaction_size_vbytes": 268,
+  "fee_rate_sats_per_vbyte": 5.0,
+  "cost_per_byte_of_data": 13.14,
+  "tx_inputs": 1,
+  "tx_outputs": 3
+}
