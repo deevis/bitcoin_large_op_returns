@@ -1,0 +1,18 @@
+{
+  "block_number": 980755,
+  "block_time": "2026-12-19T05:54:22",
+  "mined_by": "Unknown",
+  "transaction_id": "00210067c1d70119b0e9675135d884810ec2b8f68c5ef5add5fc7dfc6865020d",
+  "vout_index": 4,
+  "data_size": 201,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f5244010455c660d75f795bf91ae084ae19b2b73a93aa84d5f59d482c8131f0d0958661ec2ad20e99b926334a000003354c786942f4b78fece852ab777d610e389891482eb66ffce3f69523b61594d8ca9e4e8fa016748cc0481f6eca53bd2933bf3a5356dca7943541c283be4e7dbccd1c486eec3e3622e5088be0398c5049597a67ffe982f7d1e5724be4339a15be86e9b824818d005961ee69570edd909f21fb628815077defc1f9c0f4aabfb1681439ac0677aa62336d759a573ba99a313210690730c22c",
+  "transaction_fee_sats": 1535,
+  "transaction_size_vbytes": 1023,
+  "fee_rate_sats_per_vbyte": 1.5,
+  "cost_per_byte_of_data": 7.64,
+  "tx_inputs": 3,
+  "tx_outputs": 6
+}
