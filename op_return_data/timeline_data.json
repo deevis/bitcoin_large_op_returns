@@ -288304,5 +288304,24 @@
     "hasDecoded": true,
     "preview": "Hello. I am sending this message to request a donation. I lost 20 BTC in the last bear market. I was in a long position in 77k, 72k, and 68k and was liquidated when the market fell below 42k. The leve...",
     "blockDir": "block_980835"
+  },
+  {
+    "id": "block_980838_41142e74b1976943131988ae687fef7b1693d296f9c3dfdefd053251480807ec_1",
+    "block": 980838,
+    "timestamp": 1797711084,
+    "date": "2026-12-19T20:11:24",
+    "txid": "41142e74b1976943131988ae687fef7b1693d296f9c3dfdefd053251480807ec",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 991,
+    "feeRate": 3.2,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x247497706069a4488fcbd5e3af62b96aebc32cb68d92b5ba8ee9e5051e27f619|depositor=bc1q26nfw5gjjjvs6wlu7u7u6jzwgqu2rv08635lmh|",
+    "blockDir": "block_980838"
   }
 ]
