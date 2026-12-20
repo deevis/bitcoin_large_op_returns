@@ -289349,5 +289349,43 @@
     "hasDecoded": true,
     "preview": "Hi. I am writing to ask for a donation. I lost 20 BTC in long position at 77k, 72k, and 68k and was liquidated when the market fell below 42k. The leverage was low between 1.39 and 2.5 but it wasn't e...",
     "blockDir": "block_980867"
+  },
+  {
+    "id": "block_980869_2d0b33791854e92453f29884f046926943427e1c5efba97606e39035e1ed2fd0_0",
+    "block": 980869,
+    "timestamp": 1797735835,
+    "date": "2026-12-20T03:03:55",
+    "txid": "2d0b33791854e92453f29884f046926943427e1c5efba97606e39035e1ed2fd0",
+    "vout": 0,
+    "size": 319,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "F2Pool",
+    "fee": 150,
+    "feeRate": 0.3,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "Hi. I am writing to ask for a donation. I lost 20 BTC in long position at 77k, 72k, and 68k and was liquidated when the market fell below 42k. The leverage was low between 1.39 and 2.5 but it wasn't e...",
+    "blockDir": "block_980869"
+  },
+  {
+    "id": "block_980869_f70a4d1dcefa81aba703065176e849150b7d2066dbf5a7c7bd5c3339e84d7e20_1",
+    "block": 980869,
+    "timestamp": 1797735835,
+    "date": "2026-12-20T03:03:55",
+    "txid": "f70a4d1dcefa81aba703065176e849150b7d2066dbf5a7c7bd5c3339e84d7e20",
+    "vout": 1,
+    "size": 112,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "F2Pool",
+    "fee": 738,
+    "feeRate": 3.15,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x6974ebca9b07a8a563d0812bafe9a3f68159678d309682313fe44d2df87ad9ff|depositor=36ms4PsvZWPpMiz6DLHN9aDW1zLJyP1zi3|",
+    "blockDir": "block_980869"
   }
 ]
