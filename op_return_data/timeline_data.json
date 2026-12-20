@@ -291819,5 +291819,43 @@
     "hasDecoded": true,
     "preview": "pwt1:seal5:fecf9026684e9aacbeab8d4b73cfec4713f2c082f881481763b81765d21bc45a:eyJhbW91bnRNb2RlbCI6ImNhbm9uaWNhbC13b3JrLWFtby1wcm9vZi11bml0LWFtb3VudC12MyIsImFuY2hvclNjcmlwdFB1YktleSI6Ijc2YTkxNDU0N2UxYjhl...",
     "blockDir": "block_980958"
+  },
+  {
+    "id": "block_980959_8c04fe30f2d408d66baf7a78d6028f6d4a494d47851a51c2ba6037868b5e9b4f_1",
+    "block": 980959,
+    "timestamp": 1797788672,
+    "date": "2026-12-20T17:44:32",
+    "txid": "8c04fe30f2d408d66baf7a78d6028f6d4a494d47851a51c2ba6037868b5e9b4f",
+    "vout": 1,
+    "size": 170,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 209,
+    "feeRate": 0.26,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwb1:post:eyJ2IjoxLCJ0ZXh0IjoiTVkgVEhPVUdIVFMgQVJFIFdPUlRIIEVWRVJZIFBST09GIEJFQ0FVU0UgVEhFWSBBUkUgRlJPTSBHT0QgQU5EIEdPRCBPTkxZXG5cbiRXT1JLIiwicHJvb2ZTaWduYWxTYXRzIjo1NDZ9",
+    "blockDir": "block_980959"
+  },
+  {
+    "id": "block_980959_8c04fe30f2d408d66baf7a78d6028f6d4a494d47851a51c2ba6037868b5e9b4f_2",
+    "block": 980959,
+    "timestamp": 1797788672,
+    "date": "2026-12-20T17:44:32",
+    "txid": "8c04fe30f2d408d66baf7a78d6028f6d4a494d47851a51c2ba6037868b5e9b4f",
+    "vout": 2,
+    "size": 86,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 209,
+    "feeRate": 0.26,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwm1:m:MY THOUGHTS ARE WORTH EVERY PROOF BECAUSE THEY ARE FROM GOD AND GOD ONLY\n\n$WORK",
+    "blockDir": "block_980959"
   }
 ]
