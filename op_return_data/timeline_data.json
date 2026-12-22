@@ -297291,5 +297291,43 @@
     "hasDecoded": true,
     "preview": "I need help! I lost 20 BTC in long position at 77k, 72k, and 68k and was liquidated when the market fell below 42k. The leverage was low between 1.39 and 2.5 but it wasn't enough. Now, i'm writhing to...",
     "blockDir": "block_981208"
+  },
+  {
+    "id": "block_981209_1c79d55f5b5079c719d23643eb910e2a0524ac089c69fa2191a3a4d897e4b015_1",
+    "block": 981209,
+    "timestamp": 1797966160,
+    "date": "2026-12-22T19:02:40",
+    "txid": "1c79d55f5b5079c719d23643eb910e2a0524ac089c69fa2191a3a4d897e4b015",
+    "vout": 1,
+    "size": 254,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 198,
+    "feeRate": 0.35,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwb1:post:eyJ2IjoxLCJ0ZXh0IjoiRXZlcnlvbmUgd2lsbCBoYXZlIHRoZWlyIG93biByaWdodCB0aWVyLlxuXG5UaGUgdG9wIHRpZXIgd2lsbCBmbG93IHRocm91Z2ggdGhlIGVudGlyZSBzeXN0ZW0sIGJlbmVmaXRpbmcgdGhlIHdob2xlIG5ldHdvcmsuXG5cbl...",
+    "blockDir": "block_981209"
+  },
+  {
+    "id": "block_981209_1c79d55f5b5079c719d23643eb910e2a0524ac089c69fa2191a3a4d897e4b015_2",
+    "block": 981209,
+    "timestamp": 1797966160,
+    "date": "2026-12-22T19:02:40",
+    "txid": "1c79d55f5b5079c719d23643eb910e2a0524ac089c69fa2191a3a4d897e4b015",
+    "vout": 2,
+    "size": 147,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 198,
+    "feeRate": 0.35,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwm1:m:Everyone will have their own right tier.\n\nThe top tier will flow through the entire system, benefiting the whole network.\n\nWork in $work out",
+    "blockDir": "block_981209"
   }
 ]
