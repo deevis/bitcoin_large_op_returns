@@ -296037,5 +296037,24 @@
     "hasDecoded": true,
     "preview": "pwt1:seal5:77260da6cb34726a431210ca4d31d5126509d44e05a285ca78d7392fbad4d1c8:eyJhbW91bnRNb2RlbCI6ImNhbm9uaWNhbC13b3JrLWFtby1wcm9vZi11bml0LWFtb3VudC12MyIsImFuY2hvclNjcmlwdFB1YktleSI6Ijc2YTkxNGJjYmFlMzk2...",
     "blockDir": "block_981154"
+  },
+  {
+    "id": "block_981157_92dc0797d36f3e5c7dbc913774db3c9d56c23cba6dc0379abf233d7f0e3b1298_1",
+    "block": 981157,
+    "timestamp": 1797934190,
+    "date": "2026-12-22T10:09:50",
+    "txid": "92dc0797d36f3e5c7dbc913774db3c9d56c23cba6dc0379abf233d7f0e3b1298",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 1370,
+    "feeRate": 4.43,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0xff28efc92775eed597806e6d9630901c83582b4f81d49e45d8684efc1b7bfd9c|depositor=bc1qzxw2eu840j5awmkxkg8ugzwkuhnpf62yguxzut|",
+    "blockDir": "block_981157"
   }
 ]
