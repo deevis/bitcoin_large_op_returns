@@ -299628,5 +299628,43 @@
     "hasDecoded": true,
     "preview": "pwm1:m:Anchoring your capital to price functions you don't have any control of is how you transfer your capital to people who do control them. ",
     "blockDir": "block_981302"
+  },
+  {
+    "id": "block_981306_01301c9115122c0515970a19045b32eea9fbf3fbc9fd72cd13053c18932eae4a_1",
+    "block": 981306,
+    "timestamp": 1798029132,
+    "date": "2026-12-23T12:32:12",
+    "txid": "01301c9115122c0515970a19045b32eea9fbf3fbc9fd72cd13053c18932eae4a",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "F2Pool",
+    "fee": 963,
+    "feeRate": 3.11,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x3113780fa4b6bcb64ea3b4a80668238c497fcbd331a9b7202ac38845b8f05390|depositor=bc1q28axctur6pawenhdlg5g4egvlrgvx0ukwjy0hn|",
+    "blockDir": "block_981306"
+  },
+  {
+    "id": "block_981306_220e70c582e8b7e16db0032a363cdb10888f4b1aea5dcbda3e7461059382bced_0",
+    "block": 981306,
+    "timestamp": 1798029132,
+    "date": "2026-12-23T12:32:12",
+    "txid": "220e70c582e8b7e16db0032a363cdb10888f4b1aea5dcbda3e7461059382bced",
+    "vout": 0,
+    "size": 184,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "F2Pool",
+    "fee": 918,
+    "feeRate": 3.0,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "Dear Bean,\n\nYou were twenty-six when I started calling you that. Now it's nearly true, and you still take the stairs two at a time when you hear my key in the door.\n\nDon't stop.\nPickle",
+    "blockDir": "block_981306"
   }
 ]
