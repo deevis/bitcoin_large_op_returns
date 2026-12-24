@@ -1,0 +1,18 @@
+{
+  "block_number": 981402,
+  "block_time": "2026-12-24T06:27:04",
+  "mined_by": "CKPool",
+  "transaction_id": "7471918e854aa489b66930876dae8ed115f89aaae0a6181624639bcd4ca9cb22",
+  "vout_index": 2,
+  "data_size": 201,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f52440104a1e7879252940f5e2f1b26f0acd664d274a39d95e467892675c0d7baa408fc4625b8f7557fbf52000000170be3e35da79d148c6575cbc053df61661bd2e6d5c46884fe9d641d0a3d130a541f694d107fd2dc1f8f788c9af09f6b9b2cd84803a681a4625be27523de7e684774033a787ed2800d8b80dd755279d5c1ac55301f9ee173aeb1420ce04c256dd5a014b86320245b754985a7051603df0f62a3f6b8b83e66a763f474b4ba80016209ebad13c652840ff560e1d6d6795d7aebee99ed98be81",
+  "transaction_fee_sats": 702,
+  "transaction_size_vbytes": 468,
+  "fee_rate_sats_per_vbyte": 1.5,
+  "cost_per_byte_of_data": 3.49,
+  "tx_inputs": 2,
+  "tx_outputs": 4
+}
