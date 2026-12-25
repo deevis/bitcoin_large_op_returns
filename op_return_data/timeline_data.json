@@ -304036,5 +304036,43 @@
     "hasDecoded": true,
     "preview": "pwm1:m:THE BEST PART ABOUT PROOFOFWORK.ME IS THAT NO ONE CAN DEFRAUD ME WITH AN ABSTRACTION AGAIN\n\n$WORK",
     "blockDir": "block_981499"
+  },
+  {
+    "id": "block_981501_37c3b7b2628ade1a9e63da61f98acfc23160c161aadce9db68c58eb7b20502fe_1",
+    "block": 981501,
+    "timestamp": 1798167007,
+    "date": "2026-12-25T02:50:07",
+    "txid": "37c3b7b2628ade1a9e63da61f98acfc23160c161aadce9db68c58eb7b20502fe",
+    "vout": 1,
+    "size": 1642,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 474,
+    "feeRate": 0.25,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwt1:seal5:2fa0db2bac63f6e8bc796a4a248dd4a8916637893457c4c1c6998b3976c2f89c:eyJhbW91bnRNb2RlbCI6ImNhbm9uaWNhbC13b3JrLWFtby1wcm9vZi11bml0LWFtb3VudC12MyIsImFuY2hvclNjcmlwdFB1YktleSI6Ijc2YTkxNDU0N2UxYjhl...",
+    "blockDir": "block_981501"
+  },
+  {
+    "id": "block_981501_40c79583897d37233bb678b7a0dbeb4ec0158c20fe1278fdaa423a55154d2d26_1",
+    "block": 981501,
+    "timestamp": 1798167007,
+    "date": "2026-12-25T02:50:07",
+    "txid": "40c79583897d37233bb678b7a0dbeb4ec0158c20fe1278fdaa423a55154d2d26",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 1586,
+    "feeRate": 5.12,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0xb47a6daf9aafc207c4b91f07e90d572314bcbaaaf271b0d334cca001a08bcfd3|depositor=bc1q5hwys65hgyeardnwqyjktrtnasfqkjy7yavq5d|",
+    "blockDir": "block_981501"
   }
 ]
