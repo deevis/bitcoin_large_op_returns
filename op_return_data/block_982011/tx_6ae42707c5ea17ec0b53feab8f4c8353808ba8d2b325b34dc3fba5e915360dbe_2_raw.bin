@@ -1,0 +1,1 @@
+vout=3 contains the SHA-256d hash of the plaintext | vout=4 contains the OpenSSL command required to decrypt the ciphertext, given the encryption password contained in a file named `key.txt` | the Taproot annex contains the ciphertext itself | the encryption password and plaintext will be revealed in a later transaction

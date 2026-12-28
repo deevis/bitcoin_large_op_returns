@@ -1,0 +1,1 @@
+openssl enc -d -aes-256-cbc -salt -iter 21000000 -pbkdf2 -md sha256 -in declaration.txt.enc -out declaration.txt -pass file:key.txt
