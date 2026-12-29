@@ -316424,5 +316424,43 @@
     "hasDecoded": true,
     "preview": "0x80724817e81108a5e00e07ddba05e94cba882b02119ab90d8c2761f8f6f48328|depositor=bc1q9nlr6u9qmycgrrzqs33xkltm9ljpxtqdp2cn4w|",
     "blockDir": "block_982171"
+  },
+  {
+    "id": "block_982179_49cc58723c0e0e75f3ef18913f3e78aec500b9e33a5fa9de6bc36f3d4f3258b7_1",
+    "block": 982179,
+    "timestamp": 1798553527,
+    "date": "2026-12-29T14:12:07",
+    "txid": "49cc58723c0e0e75f3ef18913f3e78aec500b9e33a5fa9de6bc36f3d4f3258b7",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Marathon Digital",
+    "fee": 931,
+    "feeRate": 3.0,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0xee044b81ab87f4058da8769a7c1fa538a22a5a19f1804dbee9c77d648a5ee770|depositor=bc1qt95ahrlfcamq43ylkstnhcdyjva8slnglelvau|",
+    "blockDir": "block_982179"
+  },
+  {
+    "id": "block_982179_8163392be9dd4229fa1c3322ef31f140efe4a6d77d650f6ffc3621eb5dbf1c04_1",
+    "block": 982179,
+    "timestamp": 1798553527,
+    "date": "2026-12-29T14:12:07",
+    "txid": "8163392be9dd4229fa1c3322ef31f140efe4a6d77d650f6ffc3621eb5dbf1c04",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Marathon Digital",
+    "fee": 952,
+    "feeRate": 3.08,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x3231d9e781cb9c8779359612128f7aa27e1704e2b524999751ee50404f4937da|depositor=bc1qhv2akyhfjlxshcnmshsp4rnrxp2fjt9jeuucge|",
+    "blockDir": "block_982179"
   }
 ]
