@@ -316595,5 +316595,43 @@
     "hasDecoded": true,
     "preview": "0xd45e99b7b8cfe51e52588d450e584dfa59174dba7fbf97349afd77c8b90c1817|depositor=bc1quk5dzrcve4gm8lrwfrqxxkhxc995mwdyun0gek|",
     "blockDir": "block_982181"
+  },
+  {
+    "id": "block_982183_bb3a77bb832307169000e8bd2ee429dc1e5c1bd5dbddc2e383d2fd614ba59adc_1",
+    "block": 982183,
+    "timestamp": 1798555480,
+    "date": "2026-12-29T14:44:40",
+    "txid": "bb3a77bb832307169000e8bd2ee429dc1e5c1bd5dbddc2e383d2fd614ba59adc",
+    "vout": 1,
+    "size": 233,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 356,
+    "feeRate": 0.61,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwb1:post:eyJ2IjoxLCJ0ZXh0IjoiSSBib3VnaHQgMC4wMDAwMDAwNzQ5MDMwMzY2IFdPUksgb24gUHJvb2ZPZldvcmsuTWUuXG5cbjA3MjQyYTI3YTM2OWFlYTgwOWE4MDkxZDIwYWNkYmViYzA0NzNmYmFkZWYwZWI0YWUyZTUwZmU4MzI2ZTk3MzFcblxuJFdPUk...",
+    "blockDir": "block_982183"
+  },
+  {
+    "id": "block_982183_bb3a77bb832307169000e8bd2ee429dc1e5c1bd5dbddc2e383d2fd614ba59adc_2",
+    "block": 982183,
+    "timestamp": 1798555480,
+    "date": "2026-12-29T14:44:40",
+    "txid": "bb3a77bb832307169000e8bd2ee429dc1e5c1bd5dbddc2e383d2fd614ba59adc",
+    "vout": 2,
+    "size": 131,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "SpiderPool",
+    "fee": 356,
+    "feeRate": 0.61,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "pwm1:m:I bought 0.0000000749030366 WORK on ProofOfWork.Me.\n\n07242a27a369aea809a8091d20acdbebc0473fbadef0eb4ae2e50fe8326e9731\n\n$WORK",
+    "blockDir": "block_982183"
   }
 ]
