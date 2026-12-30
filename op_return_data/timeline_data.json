@@ -319939,5 +319939,24 @@
     "hasDecoded": true,
     "preview": "SHA256d only: OP_RETURN >83 bytes is invalid on the BLAKE2b chain (BIP-110)         ",
     "blockDir": "block_982340"
+  },
+  {
+    "id": "block_982341_bf3418e18f7ce6c7c414e534b69fdaa4dc342b26fdf85b931b331288bde1bf45_1",
+    "block": 982341,
+    "timestamp": 1798657921,
+    "date": "2026-12-30T19:12:01",
+    "txid": "bf3418e18f7ce6c7c414e534b69fdaa4dc342b26fdf85b931b331288bde1bf45",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "F2Pool",
+    "fee": 1242,
+    "feeRate": 4.01,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x5d2ba711c186d6cc2d8cd7e70bbfef7eff81653839263b6c815e4b72d3074ab7|depositor=bc1q6d2hsdyd4g34uxjp3wm6cuxhhu2g3hwesturqk|",
+    "blockDir": "block_982341"
   }
 ]
