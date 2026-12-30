@@ -319977,5 +319977,24 @@
     "hasDecoded": true,
     "preview": "0x5543ae22f158d264c4014862758b234228d251991f0efe0f6977ea1318c79012|depositor=bc1q6d2hsdyd4g34uxjp3wm6cuxhhu2g3hwesturqk|",
     "blockDir": "block_982345"
+  },
+  {
+    "id": "block_982355_d4aac47de59327ade1f1736ba73e06f621f6bf51b6a01659ebb0e637078785bd_1",
+    "block": 982355,
+    "timestamp": 1798663817,
+    "date": "2026-12-30T20:50:17",
+    "txid": "d4aac47de59327ade1f1736ba73e06f621f6bf51b6a01659ebb0e637078785bd",
+    "vout": 1,
+    "size": 84,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Marathon Digital",
+    "fee": 206,
+    "feeRate": 1.0,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "SHA256d only: OP_RETURN >83 bytes is invalid on the BLAKE2b chain (BIP-110)         ",
+    "blockDir": "block_982355"
   }
 ]
