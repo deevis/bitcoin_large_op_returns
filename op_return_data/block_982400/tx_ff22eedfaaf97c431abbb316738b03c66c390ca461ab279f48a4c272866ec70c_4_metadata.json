@@ -1,0 +1,18 @@
+{
+  "block_number": 982400,
+  "block_time": "2026-12-31T04:39:14",
+  "mined_by": "ViaBTC",
+  "transaction_id": "ff22eedfaaf97c431abbb316738b03c66c390ca461ab279f48a4c272866ec70c",
+  "vout_index": 4,
+  "data_size": 201,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f5244010455c660d75f795bf9088fb815e7ddf52d15015f4302a5ad2aba1e5311bb6c3fbab42b6cbb3d438d7a000022cb336f9ec510978552d2d1d0788796d9698b353a0227ba356b36d2daf161e439728c3c344edec0b7ccfbc59caddf01da87ace2d91d9145b2464314d17b63034a512c6756e873d0e840900661271bea92c36e453159cbfe3d060b0aa90952bc88d49de030654c8f761659fe2c11559ba58e5df32bb7d145097c96183f2c414384908b082030275e7e28fb8d2927e19e9513e259caca8bc6",
+  "transaction_fee_sats": 1434,
+  "transaction_size_vbytes": 956,
+  "fee_rate_sats_per_vbyte": 1.5,
+  "cost_per_byte_of_data": 7.13,
+  "tx_inputs": 2,
+  "tx_outputs": 6
+}
