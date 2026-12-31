@@ -320737,5 +320737,43 @@
     "hasDecoded": true,
     "preview": "Dear Artificial Intelligence, \nI stumbled across a letter a human wrote to you in 2016. It\u2019s been 10 years, and my, how far you\u2019ve come. When ChatGPT arrived in late 2022, it felt like a big bang. Thi...",
     "blockDir": "block_982406"
+  },
+  {
+    "id": "block_982407_518bbcbbde5ec1d5641213455cfb9b3ce0b0c0e9bd624bd1945a9e59d7b146cb_1",
+    "block": 982407,
+    "timestamp": 1798698618,
+    "date": "2026-12-31T06:30:18",
+    "txid": "518bbcbbde5ec1d5641213455cfb9b3ce0b0c0e9bd624bd1945a9e59d7b146cb",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 991,
+    "feeRate": 3.2,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0xc6271eb422c14390298f2eaa560528a80a2ad04fad7d00250da3795c46515809|depositor=bc1qlh0663rkatujz2qxdqglnagyzn0ldgmhk7ah3w|",
+    "blockDir": "block_982407"
+  },
+  {
+    "id": "block_982407_acbb521a566bf93effbdea48bba1bb5fc3cc1fae7f15f81ae29f0e0970bf48bc_1",
+    "block": 982407,
+    "timestamp": 1798698618,
+    "date": "2026-12-31T06:30:18",
+    "txid": "acbb521a566bf93effbdea48bba1bb5fc3cc1fae7f15f81ae29f0e0970bf48bc",
+    "vout": 1,
+    "size": 120,
+    "type": "text",
+    "mime": "text/plain",
+    "storageFormat": "text",
+    "miner": "Foundry USA",
+    "fee": 991,
+    "feeRate": 3.2,
+    "hasFile": false,
+    "hasDecoded": true,
+    "preview": "0x269935422edb100d81cfe2112e016619e7f5b8470a5e89d27b70428de30074e1|depositor=bc1qxjkyl72mjxcqvwnde8lzkpwcmraxp49wg9x7r5|",
+    "blockDir": "block_982407"
   }
 ]
