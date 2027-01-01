@@ -1,0 +1,18 @@
+{
+  "block_number": 982610,
+  "block_time": "2027-01-01T10:20:51",
+  "mined_by": "Unknown",
+  "transaction_id": "5fa5883cb7e589a17dcba7ab00281eed4df53792eec02de53469d7ef850d053b",
+  "vout_index": 0,
+  "data_size": 264,
+  "file_type": "binary",
+  "mime_type": "application/octet-stream",
+  "storage_format": "raw",
+  "raw_data_hex": "53484f52440105a1e7879252940f5e2c573bc85b9804de9388a12d25ae8759e09ebbcd4499fccd9e125411fef2a7f9012417caa782d449d21d63973aeae0b6cde0d527a6485fc80d35c4384ffe17d0d14c38a85201b56d26ac914f8e722945b6445b71145ad49acbebb47e1a66a11630e36785f9ea889e064001a630c400eb19cbf4d2db816c23146b78ec4d2fc9a49edc5e05e961996546e828f1c393661a9d66ff92aaae9dc77474d26fcad011788e56937a4140902ca328c2ccf5d69b60997cd70d02dab3c8979a2be98a103ecd73ab30c229061aa7df6930739f22780ab879c8cc705fb81a799b650bcd8f7725eba9ddc7e9e28db486cd69829a01573defe2880018be0e8e25",
+  "transaction_fee_sats": 672,
+  "transaction_size_vbytes": 448,
+  "fee_rate_sats_per_vbyte": 1.5,
+  "cost_per_byte_of_data": 2.55,
+  "tx_inputs": 2,
+  "tx_outputs": 2
+}
